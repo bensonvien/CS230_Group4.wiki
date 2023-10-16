@@ -44,7 +44,7 @@ Shayan Chand - Co-founder and CTO:
 
 Shayan is a co-founder and the chief technology officer (CTO). He is, of course, a technology expert with experience in software development. He will lead the integration of technology into EcoSense's solutions and oversee the development of mobile applications.
 
-Arun Sharma Dahal - Co-founder and COO:
+Arun Sharma Dahal - Co-founder and CED:
 
 Arun is a co-founder and the community engagement director (CED). He has a background in community outreach and engagement. His sociable skills and his passion for connecting with people will drive the community to a positive outlook and drive engagement initiatives.
 
