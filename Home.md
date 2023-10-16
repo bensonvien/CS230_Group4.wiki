@@ -56,11 +56,11 @@ We will focus on expanding our product line to include smart devices that are co
 
 Mobile Application Development: 
 
-We will invest in the development of a user interface friendly mobile application that will serves as a centralized platform. From this application, users will be able to find personalized eco friendly recommendations, personalized educational content, and personalized sustainability goals. The app will use technology as a leverage to provide real-time feedback, and track overall progress.
+We will invest in the development of a user interface friendly mobile application that will serve as a centralized platform. From this application, users will be able to find personalized eco friendly recommendations, educational content, and sustainability end goals. All of which will be personalized from their own data that either they manually provide, or the system's automatic tracking. The app will use technology as a leverage to provide real-time feedback, and track overall progress.
 
 Data Personalization: 
 
-We will leverage data analytics and machine learning algorithms in order to analyze user behavior, consumption patterns, and preferences. This ties in to the mobile application development previously mentioned. By understanding the person's individual needs, we will be able to provide personalized recommendations for said person. This will include sustainable products, services, and lifestyle choices; eventually increasing the likelihood of behavior change, which then becomes an adoption of said lifestyle.
+We will leverage data analytics and a variety of different algorithms, for example machine learning, in order to analyze user behavior, a number of various patterns, and preferences. This ties in to the mobile application development previously mentioned. By understanding the person's individual needs, we will be able to provide personalized recommendations for said person. This will include sustainable products, services, and lifestyle choices; eventually increasing the likelihood of behavior change, which then becomes an adoption of an improved and eco friendly lifestyle.
 
 # Key Milestones / OKRs
 
