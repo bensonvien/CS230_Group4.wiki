@@ -1,5 +1,7 @@
 # BUSINESS PLAN 
-## Company Name: EcoSense
+## Company Name:
+
+EcoSense
 
 ## Long-Term Vision Statement 
 
