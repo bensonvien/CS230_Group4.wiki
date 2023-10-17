@@ -66,22 +66,22 @@ We will leverage data analytics and a variety of different algorithms, for examp
 
 Adoption of Smart and Connected Products:
 
-* Key Result: Achieve a 20% increase in the number of customers using our smart and connected products within the first year.
+* Key Result: Achieve a 50% increase in the number of customers using our smart and connected products from first year in the next two years.
 * Measurement: Track the sales, the growth of smart devices, check customer feedback and satisfaction, and gather positive data through the use of these products.
 
 User Engagement and the Impact of our Mobile Application:
 
-* Key Result: Achieve a 30% monthly user retention rate for our mobile application within the first year.
+* Key Result: Achieve a 50% monthly user retention rate for our mobile application within three years.
 * Measurement: Monitor the number of active users, track user engagement metrics such as feature usage, gather user feedback, and conduct surveys.
 
 Personalization, Behavior Change, and Lifestyle Adoption:
 
-* Key Result: Increase the adoption of sustainable behaviors by 15% among users within two years.
+* Key Result: Increase the adoption of sustainable behaviors by 30% among users within three years.
 * Measurement: Conduct user surveys to gather self reported behavior change, track the purchase and usage of recommended eco friendly products, and analyze user data to identify trends and patterns to further increase these numbers.
 
 Environmental Impact:
 
-* Key Result: Reduce overall energy consumption by 15% through the use of our smart home solutions within three years.
+* Key Result: Reduce overall energy consumption by 30% through the use of our smart home solutions within five years.
 * Measurement: Collect all data on energy consumption before and after the installation of our smart devices, conduct energy audits, and calculate the estimated reduction in energy usage based on user feedback.
 
 # Case Study
