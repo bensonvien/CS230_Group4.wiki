@@ -129,10 +129,42 @@ What we fear, however, is complacency and inaction in the face of dire and despe
 
 # Ethics Policy
 ## Core Items
+
+Integrity and Honesty:
+Here at EcoSense, we uphold the highest standards of integrity and honesty. This includes being transparent, truthful, and accountable in our communication with stakeholders, customers, employees, and partners. We do not tolerate any form of dishonesty, fraud, or unethical behavior.
+
+Respect and Inclusion:
+Somewhat in relation to integrity and honesty, therein lies respect and inclusion. We at EcoSense are committed to fostering a diverse, inclusive, and respectful work environment. We value and respect the uniqueness and contributions of every individual, regardless of their background, race, gender, sexual orientation, or any other characteristic. We promote equal opportunities, fair treatment, and a workplace free from discrimination, harassment, or any form of prejudice.
+
+Environmental Responsibilities:
+We are dedicated to minimizing our environmental impact and promoting sustainable practices. We make strides to conserve resources, reduce waste, and actively seek eco-friendly alternatives. We comply with environmental regulations, promote energy efficiency, and contribute to the development of a more sustainable future. If it is in our operations and supply chain, we will humbly do so. 
+
+Data Privacy and Security:
+We are committed to safeguarding the privacy and security of customer and employee data. We will personally handle sensitive information responsibly, adhering to applicable data protection laws and regulations. We maintain strict security measures to protect against unauthorized access, misuse, or loss of data. We will also regularly review and update our data protection practices.
+
 ## Board
+
+Jesse Dommel - CTO at Uplight:
+
+Jesse has over 15 years of software engineering leadership experience with solutions ranging from consumer web scale to enterprise SaaS. Prior to joining Uplight, he was CTO at Sovrn and Vice President Engineering of Connected Fitness at Under Armour.
+
+We have chosen Jesse to be on our board due to his vast knowledge in the field of software engineering. We believe that his insights will provide us great benefits in regards to building our software and applications from scratch, with the knowledge he can provide and considering his background.
+
+Hugh Johnston - Vice Chairman and CFO at PepsiCo:
+
+Hugh Johnston is vice chairman and chief financial officer of PepsiCo, a global food and beverage company that maintains a product portfolio of 22 brands. Johnston joined PepsiCo in 1987 and has served in a variety of senior leadership positions, including executive vice president of global operations, president of Pepsi-Cola North America, senior vice president of transformation, senior vice president and chief financial officer, and senior vice president of mergers and acquisitions.
+
+Hugh, as the Chief Financial Officer at PepsiCo will be of great assistance for our financial inquiries. We believe that his many decades of experience in this field of finance, as well as general leadership roles will be an incredible asset for our company.
+
+Bret Arsenault - Corporate Vice President and CISO at Microsoft:
+
+Bret Arsenault is a highly seasoned executive with over 25 years of security experience within multiple tech companies. He is in charge of keeping all of Microsoft's data secure from the 21st century’s constantly growing cyber-threats, while also ensuring compliance with regulations that have been evolving at a rapid rate. He is a founding member of Security 50 and RSAC's Executive Security Action Forum (ESAF). When looking beyond that of cyber security, and security in general, Arsenault is also responsible for crisis management and overall business continuity and resilience at Microsoft. Due to part of this, he formulated his team and even coordinated the Microsoft Covid-19 response program.
+
+Bret, as the Chief Information Security Officer at Microsoft, with over 25+ years of security experience is an invaluable member for our board. He will be one of the strongest foundations for cyber security without a doubt in our minds and can contribute heavily for the safety of our customers, employees, and their data respectively. To be such a leading figure in the cyber security scene brings a significant amount of confidence and safety.
 
 # Experimentation & Priorities
 ## Experimentation (to test OKRs of Strategy)
+
 ## Priorities
 
 # YouTube Presentation 
