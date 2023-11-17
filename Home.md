@@ -165,7 +165,33 @@ Bret, as the Chief Information Security Officer at Microsoft, with over 25+ year
 # Experimentation & Priorities
 ## Experimentation (to test OKRs of Strategy)
 
+1. Adoption of Smart and Connected Products - Experiment: Prototype Demonstration
+
+* Create the smart and connected product (a non-functional variant) to visually showcase its features and benefits.
+* Tools: Mainly design software such as, for example, Adobe XD or Sketch. This is to create digital mockups, 3D printing and modeling software to create physical prototypes.
+* Usability Testing & Involving potential customers: Organize product demonstrations or showcase events where potential customers can interact with the prototype. From there, they will be able to provide feedback, express their interest and their disinterests, and more when using the product prototype.
+
+2. User Engagement and the Impact of our Mobile Application - Experiment: A/B Testing of App Features
+
+* Create two versions of the mobile application with different features or user interfaces.
+* Tools: A/B testing platforms in the likes of Optimizely, Google Optimize, etc. This is to randomize the user groups and track their overall interactions.
+* Usability Testing & Involving potential customers: Release the two versions of the app to a subset of users. Then, collect feedback through in-app surveys and/or user interviews to understand their preferences, satisfactions, as well as dissatisfactions with each version.
+
+3. Personalization, Behavior Change, and Lifestyle Adoption - Experiment: Behavior Change Tracking
+
+* Develop a built-in system that lies within the smart and connected products in order to track users' behaviors that are related to sustainability.
+* Tools: The tools involved will be IoT (Internet of Things) sensors, data analytics platforms, and machine learning algorithms to collect and analyze user data.
+* Usability Testing & Involving potential customers: Recruitment of a group of users who are willing to participate in the behavior change tracking program. We will be providing them with incentives and regular feedback based on the users' progress to encourage sustained engagement and adoption of sustainability related behaviors.
+
+4. Environmental Impact - Experiment: Energy Consumption Comparison
+
+* Installation of smart home solutions in a sample of households. Then comes the monitorization of their energy consumption before and after the installation.
+* Tools: The tools being used here would consist of smart energy meters, data logging devices, and energy monitoring software.
+* Usability Testing & Involving potential customers: Collection of various forms of data including, but not limited to, energy consumption, the conduction of energy audits, and gathering user feedback on their experiences with the product.
+
 ## Priorities
+
+The experiment that we would love to test first as a high priority is experiment 2, "User Engagement and the Impact of our Mobile Application - Experiment: A/B Testing of App Features." This is due to considering the potential impact and feasibility, that prioritizing the experiment for User Engagement and the Impact of the Mobile Application could be beneficial. This experiment can provide valuable insights into improving user retention and satisfaction with the application, which can directly impact the company's growth and customer base.
 
 # YouTube Presentation 
 
